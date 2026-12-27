@@ -1,0 +1,23 @@
+section {scroll-margin-top:0}
+@media(prefers-reduced-motion:no-preference){
+ html {scroll-behavior:smooth}
+ .page-hero > img {animation:settle 2.6s ease-out both}
+ @keyframes settle {from{transform:scale(1.045)}to{transform:scale(1)}}
+ #mobile-menu:not([hidden]) {animation:unfold .45s ease-out}
+ @keyframes unfold {from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+ details[open] > :not(summary) {animation:unfold .55s ease}
+ .media-ratio {transition:transform 1.15s cubic-bezier(.2,.65,.3,1)}
+ .service-card,.practice-card,.cta-panel a,.site-nav a,.hero-content a {transition-property:opacity,translate,transform,background-color,box-shadow;transition-duration:.5s}
+ .hero-content a span,.cta-panel a span {transition:transform .55s ease}
+ @media(hover:hover){
+  article:hover .media-ratio,.testimonial-card:hover .media-ratio {transform:scale(1.035)}
+  .service-card:hover {transform:translateY(-4px);box-shadow:0 14px 34px #0b080810}
+  .hero-content a:hover,.cta-panel a:hover,.site-nav a[data-component-type=button]:hover {transform:translateY(-2px)}
+  a:hover .material-symbols-outlined {transform:translate(2px,-1px)}
+ }
+}
+@media(prefers-reduced-motion:reduce){html {scroll-behavior:auto!important} *,*::before,*::after {transition:none!important;animation:none!important}}
+@media print {.masthead {position:relative;background:#0b0808} [data-reveal] {opacity:1!important;translate:none!important}}
+@media screen and (prefers-reduced-motion:no-preference){
+ [data-waiting] {opacity:0}
+}
