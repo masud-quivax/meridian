@@ -86,7 +86,7 @@ export default function MainContent() {
 </div>
 <div className={"flex flex-col gap-gutter-xs"}>
 <label className={"font-label text-label-md text-light-on-surface"} htmlFor={"notes"}>{"Context & Timeline"}</label>
-<textarea className={"rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-emerald-accent focus:ring-emerald-accent"} id={"notes"} name={"notes"} placeholder={"Briefly describe your upcoming transaction, tax review, or operational milestone..."} rows={"4"}></textarea>
+<textarea className={"rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-emerald-accent focus:ring-emerald-accent"} id={"notes"} name={"notes"} placeholder={"Briefly describe your upcoming transaction, tax review, or operational milestone..."} rows={4}></textarea>
 </div>
 <div className={"flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs"}>
 <span className={"font-body text-body-sm text-light-on-surface-variant flex items-center gap-gutter-xs"}>
